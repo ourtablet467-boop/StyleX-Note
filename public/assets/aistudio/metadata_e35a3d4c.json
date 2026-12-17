@@ -1,0 +1,6 @@
+{
+  "name": "StyleX Note",
+  "description": "Premium tablet-first digital handwriting and note-taking workspace for students, researchers, and professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

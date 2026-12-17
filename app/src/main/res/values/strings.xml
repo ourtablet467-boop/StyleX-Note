@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">StyleX Note</string>
+    <string name="nav_home">HOME</string>
+    <string name="nav_bookstore">BOOKSTORE</string>
+    <string name="nav_classroom">CLASSROOM</string>
+    <string name="nav_share">SHARE</string>
+    <string name="nav_profile">PROFILE</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_undo">Undo</string>
+    <string name="cd_redo">Redo</string>
+    <string name="cd_pen">Pen tool</string>
+    <string name="cd_highlighter">Highlighter tool</string>
+    <string name="cd_tape">Tape tool</string>
+    <string name="cd_eraser">Eraser tool</string>
+    <string name="cd_lasso">Lasso and selection tool</string>
+    <string name="cd_shapes">Shapes tool</string>
+    <string name="cd_text">Text tool</string>
+    <string name="cd_import_image">Import image</string>
+    <string name="cd_import_video">Import video bookmark</string>
+    <string name="cd_clipboard">Clipboard storer</string>
+    <string name="cd_geometry_box">Geometry box</string>
+    <string name="cd_laser">Laser pointer and inker</string>
+    <string name="cd_timer">Timer and stopwatch</string>
+    <string name="cd_audio_recorder">Audio recorder</string>
+    <string name="cd_table">Insert or edit table</string>
+    <string name="cd_ai_assistant">AI study assistant</string>
+    <string name="cd_calculator">Scientific calculator</string>
+    <string name="cd_input_mode">Switch stylus or finger mode</string>
+    <string name="cd_fullscreen">Toggle distraction-free fullscreen</string>
+    <string name="cd_more_menu">More workspace options</string>
+    <string name="rewarded_access_disclosure">Watch a short advertisement to unlock this feature for 24 hours, even when you\'re offline. Alternatively, upgrade to Premium for uninterrupted access.</string>
+</resources>

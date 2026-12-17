@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/lock_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_lock"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="true"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/link_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_link"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="true"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/duplicate_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_duplicate"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/ai_insight_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_ocr_with_ai"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/delete_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_trash"
+        app:selection_control_button_supports_selection_tint="false"
+        app:selection_control_button_tint_override="?attr/colorError"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/three_dot_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_three_dot_more"
+        app:selection_control_button_supports_selection_tint="false"/>
+</LinearLayout>

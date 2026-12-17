@@ -1,0 +1,65 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user workspace profile with server-enforced planTier",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID" },
+        "displayName": { "type": "string", "description": "Display name" },
+        "email": { "type": "string", "description": "User email (PII, owner-only)" },
+        "photoUrl": { "type": "string", "description": "Avatar URL" },
+        "planTier": { "type": "string", "enum": ["free", "premium"], "description": "Subscription tier" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp" }
+      },
+      "required": ["userId", "displayName", "planTier", "createdAt", "updatedAt"]
+    },
+    "CloudNotebook": {
+      "title": "CloudNotebook",
+      "description": "Synced StyleX notebook snapshot backed up under the owner's user subtree",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "title": { "type": "string", "description": "Notebook title" },
+        "templateType": { "type": "string", "description": "Default paper template" },
+        "pageCount": { "type": "integer", "description": "Number of pages" },
+        "contentJson": { "type": "string", "description": "Serialized pages and vector strokes" },
+        "isShared": { "type": "boolean", "description": "Whether a share record exists" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp" }
+      },
+      "required": ["userId", "title", "templateType", "pageCount", "contentJson", "isShared", "createdAt", "updatedAt"]
+    },
+    "SharedNote": {
+      "title": "SharedNote",
+      "description": "Explicitly shared notebook summary with owner-controlled privacy mode",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "ownerName": { "type": "string", "description": "Owner display name" },
+        "title": { "type": "string", "description": "Shared note title" },
+        "previewText": { "type": "string", "description": "Summary or text excerpt" },
+        "accessMode": { "type": "string", "enum": ["private", "view", "classroom"], "description": "Sharing visibility" },
+        "pageCount": { "type": "integer", "description": "Number of pages" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp" }
+      },
+      "required": ["ownerId", "ownerName", "title", "previewText", "accessMode", "pageCount", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Owner-isolated user profile document"
+    },
+    "/users/{userId}/notebooks/{notebookId}": {
+      "schema": { "$ref": "#/entities/CloudNotebook" },
+      "description": "Owner-isolated cloud backup of user notebooks"
+    },
+    "/shared_notes/{shareId}": {
+      "schema": { "$ref": "#/entities/SharedNote" },
+      "description": "Owner-managed shared notes with explicit accessMode controls"
+    }
+  }
+}

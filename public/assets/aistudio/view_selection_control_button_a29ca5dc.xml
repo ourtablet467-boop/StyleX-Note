@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/circle_shape"
+    android:focusable="false"
+    android:clickable="true"
+    android:layout_width="@dimen/selection_control_button_size"
+    android:layout_height="@dimen/selection_control_button_size"
+    android:foreground="?attr/selectableItemBackground"
+    android:backgroundTint="@color/transparent">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/selection_control_button_icon"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/selection_control_button_icon_default_margin"
+        android:src="@color/black"
+        app:shapeAppearanceOverlay="@style/ShapeableCircle"
+        app:strokeColor="?attr/colorOutlineVariant"
+        app:strokeWidth="1dp"/>
+    <TextView
+        android:textColor="?attr/colorOnSurface"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/selection_control_button_text"
+        android:background="@drawable/circular_button_shape_transparent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:maxLines="1"
+        android:autoSizeTextType="uniform"
+        android:autoSizeStepGranularity="1sp"
+        android:autoSizeMinTextSize="8sp"
+        android:autoSizeMaxTextSize="15sp"
+        style="@style/TextAppearance.Material3.BodyMedium"/>
+</FrameLayout>

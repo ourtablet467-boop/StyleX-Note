@@ -1,0 +1,6 @@
+{
+  "name": "StyleX Note",
+  "description": "Professional digital writing, annotation, learning, and document workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

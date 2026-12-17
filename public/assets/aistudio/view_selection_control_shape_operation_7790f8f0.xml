@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/resize_shape_constraint_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_shape_constraint"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="true"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/remove_shape_control_point_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_cut"
+        app:selection_control_button_icon_margin="7dp"
+        app:selection_control_button_selection_tint_override="?attr/colorError"
+        app:selection_control_button_supports_selection_tint="true"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/update_shape_per_vertex_corner_radius_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_corner_radius"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="true"/>
+    <View
+        android:id="@+id/resize_operation_divider"
+        android:background="?attr/colorOutlineVariant"
+        android:layout_width="@dimen/selection_control_divider_width"
+        android:layout_height="@dimen/selection_control_divider_height"
+        android:layout_marginHorizontal="@dimen/selection_control_divider_horizontal_margin"/>
+</LinearLayout>

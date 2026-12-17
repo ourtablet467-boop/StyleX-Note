@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/rectangle_crop_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_crop_rect"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="true"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/oval_crop_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_crop_circle"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="true"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/path_crop_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_dash_curve"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="true"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/segmentation_crop_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_image_segmentation"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="false"/>
+    <com.yygg.note.app.note.selectioncontrol.buttons.SketchSelectionControlButton
+        android:id="@+id/restore_crop_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:selection_control_button_icon="@drawable/ic_reset"
+        app:selection_control_button_icon_margin="6dp"
+        app:selection_control_button_supports_selection_tint="false"/>
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/include_pencil_popup_params_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.onyx.galaxy.note.editor.view.custom.StickSeekBarContainer
+        android:id="@+id/seek_bar_pressure"
+        android:layout_width="match_parent"
+        app:isDisplayFloatValue="false"
+        app:isStick="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:progressValueSuffix="@string/unit_percent"
+        app:seekBarTitle="@string/pressure_sensitivity"
+        app:segmentCount="10"
+        style="@style/seekBarContainerStyle"/>
+    <com.onyx.galaxy.note.editor.view.custom.StickSeekBarContainer
+        android:id="@+id/seek_bar_thickness"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toBottomOf="@+id/seek_bar_pressure"
+        app:progressValueSuffix="@string/unit_mm"
+        app:seekBarTitle="@string/thickness"
+        style="@style/seekBarContainerStyle"/>
+    <com.onyx.galaxy.note.editor.view.custom.StickSeekBarContainer
+        android:id="@+id/seek_bar_alpha"
+        android:layout_width="match_parent"
+        app:isDisplayFloatValue="false"
+        app:isStick="true"
+        app:layout_constraintTop_toBottomOf="@+id/seek_bar_thickness"
+        app:progressValueSuffix="%"
+        app:seekBarTitle="@string/transparency_factor_desc"
+        app:segmentCount="10"
+        style="@style/seekBarContainerStyle"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
